@@ -1,24 +1,42 @@
 {
   "name": "form-validator-cn",
   "version": "1.0.1",
-  "description": "轻量级中文业务表单验证库（TS 零依赖）",
+  "description": "A lightweight, zero-dependency TypeScript form validator for Chinese scenarios.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "tsup src/index.ts  --minify",
+    "build": "tsup src/index.ts --minify",
     "dev": "tsup src/index.ts --watch"
   },
   "keywords": [
     "form",
     "validator",
-    "表单验证",
-    "手机号",
-    "身份证",
-    "中文表单"
+    "form-validator",
+    "validation",
+    "typescript",
+    "zero-dependency",
+    "chinese",
+    "phone",
+    "idcard"
   ],
-  "author": "",
+  "author": {
+    "name": "Dong Xiang",
+    "email": "3631247406@qq.com",
+    "url": "https://github.com/dxiangwiki"
+  },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dxiangwiki/form-validator-cn.git"
+  },
+  "homepage": "https://github.com/dxiangwiki/form-validator-cn#readme",
   "devDependencies": {
     "tsup": "^8.5.1",
     "typescript": "^6.0.3"

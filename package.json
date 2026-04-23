@@ -1,0 +1,26 @@
+{
+  "name": "form-validator-cn",
+  "version": "1.0.1",
+  "description": "轻量级中文业务表单验证库（TS 零依赖）",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts  --minify",
+    "dev": "tsup src/index.ts --watch"
+  },
+  "keywords": [
+    "form",
+    "validator",
+    "表单验证",
+    "手机号",
+    "身份证",
+    "中文表单"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3"
+  }
+}
